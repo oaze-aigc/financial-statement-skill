@@ -1,0 +1,6 @@
+name: "financial_statement"
+title: "Financial Statement Analysis"
+description: "触发词「帮我看财务报表」。解读资产负债表、利润表、现金流量表：三表勾稽、盈利/偿债/营运/成长比率、杜邦分解与红旗信号。仅作信息解读，不构成投资建议。Read financial statements: three-statement linkage, ratios and DuPont decomposition. Information only, not investment advice."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
